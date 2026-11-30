@@ -3,4 +3,16 @@
 #Fecha: 26/11/2026
 #Por: Juan Agea Rodríguez
 
-#(Lo tengo guardado localmente en el ordenador del instituto)
+#Tiene una cadena con las vocales en mayuscula y minuscula
+vocales="aeiouAEIOU"
+#Se pide
+caracter=str(input("Ingrese un caracter: "))
+#Si pones espacio se rompe el while.
+while caracter != " ":
+    caracter = str(input("Ingrese un caracter: "))
+    #Analiza letra por letra y valora si esta en la cadena.
+    for letra in caracter:
+        if letra in vocales:
+            print(letra, "-> VOCAL")
+        else:
+            print("NO VOCAL")
